@@ -1,4 +1,10 @@
 ﻿# QuasarDash - Dashboard Financeiro
+ <img width="1895" height="980" alt="image" src="https://github.com/user-attachments/assets/89da4895-9400-4903-864f-aafc3d30ce0d" />
+ <img width="1880" height="983" alt="image" src="https://github.com/user-attachments/assets/5992b2f9-01a3-40ae-abb9-df545526cac8" />
+ <img width="1890" height="974" alt="image" src="https://github.com/user-attachments/assets/08110fe2-07e4-4141-b2d6-06fb5ccdf69b" />
+
+
+
 
 Dashboard financeiro interativo construido com **Quasar Framework** e **Vue 3**.
 
