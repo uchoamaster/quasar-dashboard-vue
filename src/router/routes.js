@@ -3,12 +3,11 @@ const routes = [
     path: '/',
     component: () => import('layouts/MainLayout.vue'),
     children: [
-      { path: '', component: () => import('pages/IndexPage.vue') }
+      { path: '', component: () => import('pages/OverviewPage.vue'), meta: { title: 'Overview' } },
+      { path: 'transactions', component: () => import('pages/TransactionsPage.vue'), meta: { title: 'Transacoes' } },
+      { path: 'analytics', component: () => import('pages/AnalyticsPage.vue'), meta: { title: 'Analises' } },
     ]
   },
-
-  // Always leave this as last one,
-  // but you can also remove it
   {
     path: '/:catchAll(.*)*',
     component: () => import('pages/ErrorNotFound.vue')
@@ -16,3 +15,4 @@ const routes = [
 ]
 
 export default routes
+
